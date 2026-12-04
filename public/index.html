@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RuralPass — Rural Credentialling & Clinical Protocols</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <strong>RuralPass</strong>
+      <span class="tag-subtle">AU Rural Health</span>
+    </div>
+
+    <div class="mode-switch" role="tablist">
+      <button id="btnModeDoctor" class="mode-btn active" onclick="setMode('doctor')">Doctor View</button>
+      <button id="btnModeHospital" class="mode-btn" onclick="setMode('hospital')">Hospital View</button>
+    </div>
+
+    <div class="topbar-controls">
+      <label class="ctrl-label">
+        <span id="actorLabel">Doctor:</span>
+        <select id="actorSelect" onchange="onActorChange()"></select>
+      </label>
+
+      <label class="ctrl-label">
+        <span>AI:</span>
+        <select id="providerSelect" onchange="onProviderChange()">
+          <option value="calibrated-hybrid">RAG + Jev (Calibrated)</option>
+          <option value="typesafe-jev">TypeSafe Jev API</option>
+          <option value="gemini-decision-1">Gemini Decision-1</option>
+          <option value="gemini-2.5-flash">Gemini 2.5 Flash</option>
+          <option value="openai-decisions">OpenAI Decisions</option>
+        </select>
+      </label>
+
+      <button class="btn-ghost" onclick="resetDemo()" title="Reset demo to initial state">Reset</button>
+    </div>
+  </header>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <main id="appRoot" class="container"></main>
+
+  <!-- Official PDF & Credential Viewer Modal -->
+  <div id="pdfModal" class="modal hidden" onclick="if(event.target===this) closePdf()">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <strong id="pdfModalTitle">Document Viewer</strong>
+          <div class="compliance-note">Verbatim source document — assistive reference only; clinician judgment applies (TGA CDSS Limb 5).</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <a id="pdfExternalLink" href="#" target="_blank" rel="noopener" class="btn-secondary">Open Tab ↗</a>
+          <button class="btn-ghost" onclick="closePdf()">✕ Close</button>
+        </div>
+      </div>
+      <iframe id="pdfFrame" src="about:blank" title="PDF Viewer"></iframe>
+    </div>
+  </div>
+
+  <!-- Clean Change Rule / Protocol Modal (Consequences of a Change) -->
+  <div id="editModal" class="modal hidden" onclick="if(event.target===this) closeEditModal()">
+    <div class="modal-dialog">
+      <div class="card-header">
+        <h3 id="editModalTitle">Update & Trace Consequences</h3>
+        <button class="btn-ghost" onclick="closeEditModal()">✕</button>
+      </div>
+      <p id="editModalSub" style="margin-bottom:8px;"></p>
+      <div id="editPresets" class="pills" style="margin-bottom:10px;"></div>
+      <textarea id="editTextarea" rows="4"></textarea>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+        <span class="compliance-note">Flags affected apps, docs & clinicians — never auto-revokes privileges.</span>
+        <button class="btn-primary" onclick="submitEditModal()">Save & Trace Impact</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

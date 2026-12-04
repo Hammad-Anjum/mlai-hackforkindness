@@ -1,0 +1,11 @@
+{
+  "name": "ruralpass-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.ts",
+    "start": "node src/server.ts",
+    "test": "node src/verify.ts"
+  }
+}

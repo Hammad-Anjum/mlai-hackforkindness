@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env
+.env.local
+data/ruralpass.db
+data/ruralpass.db-wal
+data/ruralpass.db-shm
+data/uploads
+.DS_Store

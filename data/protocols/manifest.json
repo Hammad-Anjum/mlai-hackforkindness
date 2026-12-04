@@ -1,0 +1,331 @@
+[
+  {
+    "id": "qld-sepsis-rural-adult",
+    "hospital_slug": "qld-rural",
+    "hospital_name": "Queensland Health \u2014 Rural & Remote Facilities (Torres & Cape / Central West)",
+    "state": "QLD",
+    "title": "ED Non-Pregnant Adult Sepsis Pathway (Rural and Remote Facilities)",
+    "expertise_tags": [
+      "Emergency Medicine",
+      "Rural Generalist",
+      "Critical Care"
+    ],
+    "disease_keywords": [
+      "sepsis",
+      "septic shock",
+      "infection",
+      "lactate",
+      "hypotension",
+      "antibiotics",
+      "qSOFA",
+      "fever"
+    ],
+    "filename": "qld_rural_adult_sepsis_pathway.pdf",
+    "resolved_url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0036/1357569/ed-adult-sepsis-pathway-rural-high-mrsa.pdf",
+    "local_path": "data/protocols/qld-rural/qld_rural_adult_sepsis_pathway.pdf",
+    "size_bytes": 461962
+  },
+  {
+    "id": "qld-pccm-emergency",
+    "hospital_slug": "qld-rural",
+    "hospital_name": "Queensland Health \u2014 Rural & Remote Facilities (Torres & Cape / Central West)",
+    "state": "QLD",
+    "title": "Primary Clinical Care Manual (PCCM) \u2014 Emergency Care & Trauma Protocols",
+    "expertise_tags": [
+      "Emergency Medicine",
+      "Rural Generalist",
+      "Obstetrics & Maternity"
+    ],
+    "disease_keywords": [
+      "emergency",
+      "resuscitation",
+      "trauma",
+      "anaphylaxis",
+      "chest pain",
+      "trauma in pregnancy",
+      "airway"
+    ],
+    "filename": "qld_pccm_emergency_chapter.pdf",
+    "resolved_url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0018/1215027/3.Emergency.pdf",
+    "local_path": "data/protocols/qld-rural/qld_pccm_emergency_chapter.pdf",
+    "size_bytes": 2940181
+  },
+  {
+    "id": "qld-rress-resus-trolley",
+    "hospital_slug": "qld-rural",
+    "hospital_name": "Queensland Health \u2014 Rural & Remote Facilities (Torres & Cape / Central West)",
+    "state": "QLD",
+    "title": "Rural & Remote Emergency Services Standardisation (RRESS) \u2014 Resuscitation Trolley Guideline",
+    "expertise_tags": [
+      "Emergency Medicine",
+      "Anaesthetics & Airway",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "cardiac arrest",
+      "resuscitation",
+      "defibrillation",
+      "airway",
+      "ALS",
+      "adrenaline",
+      "intubation"
+    ],
+    "filename": "qld_rress_resuscitation_trolley.pdf",
+    "resolved_url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0020/1066601/rress-resus-trolley.pdf",
+    "local_path": "data/protocols/qld-rural/qld_rress_resuscitation_trolley.pdf",
+    "size_bytes": 446801
+  },
+  {
+    "id": "qld-rreml-medicines",
+    "hospital_slug": "qld-rural",
+    "hospital_name": "Queensland Health \u2014 Rural & Remote Facilities (Torres & Cape / Central West)",
+    "state": "QLD",
+    "title": "Rural and Remote Essential Medicines List (RREML) Clinical Guideline",
+    "expertise_tags": [
+      "Rural Generalist",
+      "General Medicine",
+      "Emergency Medicine"
+    ],
+    "disease_keywords": [
+      "essential medicines",
+      "antibiotics",
+      "anaphylaxis",
+      "thrombolysis",
+      "analgesia",
+      "antivenom",
+      "formulary"
+    ],
+    "filename": "qld_rural_essential_medicines_list.pdf",
+    "resolved_url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0036/1492929/RREML_guideline_v2.0_updated.pdf",
+    "local_path": "data/protocols/qld-rural/qld_rural_essential_medicines_list.pdf",
+    "size_bytes": 308907
+  },
+  {
+    "id": "qld-qcg-neonatal-resus",
+    "hospital_slug": "qld-rural",
+    "hospital_name": "Queensland Health \u2014 Rural & Remote Facilities (Torres & Cape / Central West)",
+    "state": "QLD",
+    "title": "Queensland Clinical Guidelines \u2014 Neonatal Resuscitation",
+    "expertise_tags": [
+      "Obstetrics & Maternity",
+      "Paediatrics",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "neonatal resuscitation",
+      "newborn",
+      "apgar",
+      "bradycardia",
+      "positive pressure ventilation",
+      "meconium",
+      "delivery"
+    ],
+    "filename": "qld_neonatal_resuscitation.pdf",
+    "resolved_url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0011/140600/g-resus.pdf",
+    "local_path": "data/protocols/qld-rural/qld_neonatal_resuscitation.pdf",
+    "size_bytes": 1437726
+  },
+  {
+    "id": "nsw-paediatric-sepsis",
+    "hospital_slug": "nsw-rural",
+    "hospital_name": "NSW Health \u2014 Rural & Regional LHDs (Hunter New England / Western NSW)",
+    "state": "NSW",
+    "title": "NSW Health Paediatric Sepsis Pathway",
+    "expertise_tags": [
+      "Paediatrics",
+      "Emergency Medicine",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "paediatric sepsis",
+      "febrile child",
+      "tachypnoea",
+      "meningitis",
+      "fluid bolus",
+      "ceftriaxone",
+      "septic child"
+    ],
+    "filename": "nsw_paediatric_sepsis_pathway.pdf",
+    "resolved_url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0008/343475/Paediatric-Sepsis-Pathway.pdf",
+    "local_path": "data/protocols/nsw-rural/nsw_paediatric_sepsis_pathway.pdf",
+    "size_bytes": 797470
+  },
+  {
+    "id": "nsw-snake-spider-bite",
+    "hospital_slug": "nsw-rural",
+    "hospital_name": "NSW Health \u2014 Rural & Regional LHDs (Hunter New England / Western NSW)",
+    "state": "NSW",
+    "title": "NSW Health \u2014 Snake and Spider Bites Clinical Management Guideline",
+    "expertise_tags": [
+      "Emergency Medicine",
+      "Critical Care",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "snakebite",
+      "spider bite",
+      "envenomation",
+      "brown snake",
+      "tiger snake",
+      "funnel-web",
+      "antivenom",
+      "coagulopathy",
+      "PBI"
+    ],
+    "filename": "nsw_snake_and_spider_bite_management.pdf",
+    "resolved_url": "https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/GL2024_007.pdf",
+    "local_path": "data/protocols/nsw-rural/nsw_snake_and_spider_bite_management.pdf",
+    "size_bytes": 533508
+  },
+  {
+    "id": "nsw-maternal-sepsis",
+    "hospital_slug": "nsw-rural",
+    "hospital_name": "NSW Health \u2014 Rural & Regional LHDs (Hunter New England / Western NSW)",
+    "state": "NSW",
+    "title": "NSW CEC Maternal Sepsis Pathway (Antenatal & Postpartum)",
+    "expertise_tags": [
+      "Obstetrics & Maternity",
+      "Emergency Medicine",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "maternal sepsis",
+      "chorioamnionitis",
+      "puerperal sepsis",
+      "postpartum fever",
+      "obstetric emergency",
+      "pregnancy"
+    ],
+    "filename": "nsw_cec_maternal_sepsis_pathway.pdf",
+    "resolved_url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0008/292193/Maternal-Sepsis-Pathway.pdf",
+    "local_path": "data/protocols/nsw-rural/nsw_cec_maternal_sepsis_pathway.pdf",
+    "size_bytes": 783152
+  },
+  {
+    "id": "wachs-peripheral-vasopressor",
+    "hospital_slug": "wa-country",
+    "hospital_name": "WA Country Health Service (WACHS \u2014 Kimberley / Pilbara / Goldfields)",
+    "state": "WA",
+    "title": "WACHS Peripheral Vasopressor Infusion Guideline (Adults)",
+    "expertise_tags": [
+      "Critical Care",
+      "Anaesthetics & Airway",
+      "Emergency Medicine",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "vasopressor",
+      "noradrenaline",
+      "adrenaline",
+      "metaraminol",
+      "septic shock",
+      "hypotension",
+      "peripheral IV",
+      "extravasation"
+    ],
+    "filename": "wachs_peripheral_vasopressor_infusion.pdf",
+    "resolved_url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Peripheral-Vasopressor-Infusion-Guideline---Adults.pdf?thn=0",
+    "local_path": "data/protocols/wa-country/wachs_peripheral_vasopressor_infusion.pdf",
+    "size_bytes": 78891
+  },
+  {
+    "id": "wachs-unplanned-birth-non-birthing",
+    "hospital_slug": "wa-country",
+    "hospital_name": "WA Country Health Service (WACHS \u2014 Kimberley / Pilbara / Goldfields)",
+    "state": "WA",
+    "title": "WACHS Imminent Unplanned Birth at a Non-Birthing Site Policy",
+    "expertise_tags": [
+      "Obstetrics & Maternity",
+      "Emergency Medicine",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "imminent birth",
+      "unplanned delivery",
+      "postpartum haemorrhage",
+      "PPH",
+      "precipitate labour",
+      "non-birthing hospital",
+      "RFDS"
+    ],
+    "filename": "wachs_imminent_unplanned_birth_non_birthing_site.pdf",
+    "resolved_url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Imminent-Unplanned-Birth-at-a-Non-Birthing-Site-Policy.pdf?thn=0",
+    "local_path": "data/protocols/wa-country/wachs_imminent_unplanned_birth_non_birthing_site.pdf",
+    "size_bytes": 681599
+  },
+  {
+    "id": "wachs-preterm-labour",
+    "hospital_slug": "wa-country",
+    "hospital_name": "WA Country Health Service (WACHS \u2014 Kimberley / Pilbara / Goldfields)",
+    "state": "WA",
+    "title": "WACHS Preterm Labour Clinical Practice Policy",
+    "expertise_tags": [
+      "Obstetrics & Maternity",
+      "Paediatrics",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "preterm labour",
+      "tocolysis",
+      "nifedipine",
+      "betamethasone",
+      "magnesium sulphate",
+      "premature",
+      "in utero transfer"
+    ],
+    "filename": "wachs_preterm_labour_policy.pdf",
+    "resolved_url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Preterm-Labour-Policy.pdf?thn=0",
+    "local_path": "data/protocols/wa-country/wachs_preterm_labour_policy.pdf",
+    "size_bytes": 206271
+  },
+  {
+    "id": "wachs-ed-patient-assessment",
+    "hospital_slug": "wa-country",
+    "hospital_name": "WA Country Health Service (WACHS \u2014 Kimberley / Pilbara / Goldfields)",
+    "state": "WA",
+    "title": "WACHS Patient Assessment and Management in the Emergency Department Policy",
+    "expertise_tags": [
+      "Emergency Medicine",
+      "General Medicine",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "triage",
+      "emergency assessment",
+      "clinical deterioration",
+      "vital signs",
+      "escalation",
+      "ETS",
+      "rural ED"
+    ],
+    "filename": "wachs_ed_patient_assessment_policy.pdf",
+    "resolved_url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Patient-Assessment-and-Management-in-the-Emergency-Department-Policy.pdf?thn=0",
+    "local_path": "data/protocols/wa-country/wachs_ed_patient_assessment_policy.pdf",
+    "size_bytes": 688585
+  },
+  {
+    "id": "wachs-maternal-newborn-sepsis",
+    "hospital_slug": "wa-country",
+    "hospital_name": "WA Country Health Service (WACHS \u2014 Kimberley / Pilbara / Goldfields)",
+    "state": "WA",
+    "title": "WACHS Prevention of Maternal and Newborn Sepsis Policy (EOGBSD)",
+    "expertise_tags": [
+      "Obstetrics & Maternity",
+      "Paediatrics",
+      "Rural Generalist"
+    ],
+    "disease_keywords": [
+      "maternal sepsis",
+      "newborn sepsis",
+      "neonatal sepsis",
+      "GBS",
+      "group B strep",
+      "benzylpenicillin",
+      "intrapartum prophylaxis"
+    ],
+    "filename": "wachs_maternal_newborn_sepsis_policy.pdf",
+    "resolved_url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Prevention-of-Maternal-and-Newborn-Sepsis-Policy.PDF?thn=0",
+    "local_path": "data/protocols/wa-country/wachs_maternal_newborn_sepsis_policy.pdf",
+    "size_bytes": 188571
+  }
+]
